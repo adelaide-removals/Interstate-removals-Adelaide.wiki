@@ -8,7 +8,7 @@ If you check the internet today, you will find many moving companies that deal w
 
 **2. **Ascertain your needs- Do you require special services from your moving company when you are moving from one state to another. For instance, you might have to relocate with a piano or a heavy item/items- check and see whether the moving company you choose has the skills and experience of moving with pianos and bulky items. The same goes for plants, valuable items etc. 
 
-**3. **Are their professionals certified, insured and licensed- For interstate moving, you need companies that are certified, insured and licensed. Before choosing the relocation company for the move, make sure the company has the proper license, certifications and is insured. [Lean More about Delco Removals](https://www.delcoremovals.com.au/) by clicking here. 
+**3. **Are their professionals certified, insured and licensed- For interstate moving, you need companies that are certified, insured and licensed. Before choosing the relocation company for the move, make sure the company has the proper license, certifications and is insured. [Learn More about Delco Removals](https://www.delcoremovals.com.au/) by clicking here. 
 
 **4.** What are the costs of relocation- The costs of the interstate location will depend upon your budget- so ask for price quotes from reliable companies in the market before you choose the right relocation company for your needs! Check the services you will receive for the costs that are given to you. 
 
